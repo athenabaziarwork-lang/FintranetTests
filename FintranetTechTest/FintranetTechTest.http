@@ -1,0 +1,6 @@
+@FintranetTechTest_HostAddress = http://localhost:5224
+
+GET {{FintranetTechTest_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

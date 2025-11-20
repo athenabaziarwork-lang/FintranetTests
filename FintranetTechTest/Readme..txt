@@ -1,0 +1,1 @@
+The Hours and amounts for the congestion tax in Gothenburg are handled in the TimeBracket table in the code.
